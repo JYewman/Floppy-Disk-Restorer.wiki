@@ -1,6 +1,6 @@
-# Floppy Workbench Wiki
+# Floppy Disk Workbench Wiki
 
-Welcome to the **Floppy Workbench** documentation wiki. This comprehensive guide covers everything you need to know about using Floppy Workbench for floppy disk analysis, recovery, and preservation.
+Welcome to the **Floppy Disk Workbench** documentation wiki. This comprehensive guide covers everything you need to know about using Floppy Disk Workbench for floppy disk analysis, recovery, and preservation.
 
 ![Floppy Workbench](https://raw.githubusercontent.com/JYewman/Floppy-Disk-Restorer/refs/heads/main/screenshots/Screenshot_1.png)
 
